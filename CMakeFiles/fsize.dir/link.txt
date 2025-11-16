@@ -1,0 +1,1 @@
+/usr/bin/cc  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/fsize.dir/write_read.c.o CMakeFiles/fsize.dir/fsize.c.o -o fsize

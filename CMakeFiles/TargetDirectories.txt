@@ -1,0 +1,4 @@
+/Users/adnanabdulle/CLionProjects/COMP-3980-assign3/CMakeFiles/fsized.dir
+/Users/adnanabdulle/CLionProjects/COMP-3980-assign3/CMakeFiles/fsize.dir
+/Users/adnanabdulle/CLionProjects/COMP-3980-assign3/CMakeFiles/edit_cache.dir
+/Users/adnanabdulle/CLionProjects/COMP-3980-assign3/CMakeFiles/rebuild_cache.dir
